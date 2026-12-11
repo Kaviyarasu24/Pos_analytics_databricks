@@ -307,9 +307,15 @@
             "spec": {
               "frame": {
                 "showTitle": true,
-                "title": "Daily Revenue Trend"
+                "title": {
+                  "value": "Daily Revenue Trend",
+                  "fields": []
+                }
               },
               "version": 3,
+              "mark": {
+                "lineShape": "linear"
+              },
               "widgetType": "line",
               "encodings": {
                 "x": {
@@ -325,6 +331,9 @@
                   "scale": {
                     "type": "quantitative"
                   }
+                },
+                "label": {
+                  "show": false
                 }
               },
               "data": {
@@ -364,7 +373,10 @@
             "spec": {
               "frame": {
                 "showTitle": true,
-                "title": "Revenue by Payment Method"
+                "title": {
+                  "value": "Revenue by Payment Method",
+                  "fields": []
+                }
               },
               "version": 3,
               "widgetType": "pie",
@@ -382,6 +394,9 @@
                   "scale": {
                     "type": "categorical"
                   }
+                },
+                "label": {
+                  "show": true
                 }
               },
               "data": {
